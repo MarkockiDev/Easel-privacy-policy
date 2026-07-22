@@ -1,2 +1,2 @@
 # Easel-privacy-policy
-Hello World
+The Easel mobile app privacy policy website
